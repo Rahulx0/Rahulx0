@@ -1,0 +1,26 @@
+{
+  "username": "Rahulx0",
+  "name": "Rahul",
+  "role": "DevOps engineer automating the path from commit to cloud.",
+  "location": "Jammu, India",
+  "avatar": "./assets/avatar.jpg",
+  "about": [
+    { "message": "Building reliable cloud delivery pipelines", "date": "today" },
+    { "message": "Learning Kubernetes, GitOps and platform engineering", "date": "this week" },
+    { "message": "Shipped infrastructure automation with Terraform and Jenkins", "date": "last month" },
+    { "message": "Started building with code and automation", "date": "2024" }
+  ],
+  "stack": ["AWS", "Kubernetes", "Docker", "Terraform", "Jenkins", "GitHub Actions", "Ansible", "Git", "Linux", "Prometheus", "Grafana", "Bash", "JavaScript", "Python", "GitOps", "CI/CD"],
+  "projects": [
+    { "name": "CI-CD_EKS-GitHub_Actions", "url": "https://github.com/Rahulx0/CI-CD_EKS-GitHub_Actions", "description": "End-to-end CI/CD pipeline for deploying a DevOps wiki to Amazon EKS with GitHub Actions.", "language": "JavaScript", "tags": ["AWS EKS", "GitHub Actions", "CI/CD"] },
+    { "name": "automation-etp", "url": "https://github.com/Rahulx0/automation-etp", "description": "Infrastructure automation repository with Terraform, Ansible and Jenkins pipeline files.", "language": "HCL", "tags": ["Terraform", "Ansible", "Jenkins"] },
+    { "name": "devops-grafana-deployment-pipeline", "url": "https://github.com/Rahulx0/devops-grafana-deployment-pipeline", "description": "Deployment pipeline combining Terraform infrastructure, Ansible playbooks and Jenkins.", "language": "HCL", "tags": ["Grafana", "Terraform", "Ansible"] },
+    { "name": "jenkins-pipeline-", "url": "https://github.com/Rahulx0/jenkins-pipeline-", "description": "A compact Jenkins pipeline project with a Jenkinsfile and shell automation script.", "language": "Shell", "tags": ["Jenkins", "Shell", "Automation"] }
+  ],
+  "links": [
+    { "label": "Instagram", "url": "https://instagram.com/", "icon": "instagram" },
+    { "label": "GitHub", "url": "https://github.com/Rahulx0", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://linkedin.com/in/", "icon": "linkedin" },
+    { "label": "Email", "url": "mailto:your-email@example.com", "icon": "mail" }
+  ]
+}
