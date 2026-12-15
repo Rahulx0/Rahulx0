@@ -11,7 +11,7 @@ if (!token) {
 }
 
 const username = JSON.parse(await (await import('node:fs/promises')).readFile(resolve(here, 'config.json'), 'utf8')).username;
-const query = `query($login:String!){ user(login:$login){ name login followers{totalCount} repositories(ownerAffiliations:OWNER,first:100,privacy:PUBLIC,orderBy:{field:UPDATED_AT,direction:DESC}){totalCount nodes{name url description stargazerCount primaryLanguage{name color} languages(first:20,orderBy:{field:SIZE,direction:DESC}){edges{size node{name color}}}}} contributionsCollection{totalCommitContributions contributionCalendar{totalContributions weeks{contributionDays{date contributionCount weekday}}}} pullRequests(first:1){totalCount} issues(first:1){totalCount} repositoriesContributedTo(first:100,contributionTypes:[COMMIT,ISSUE,PULL_REQUEST,REVIEW]){totalCount} } }`;
+const query = `query($login:String!){ user(login:$login){ name login followers{totalCount} repositories(ownerAffiliations:OWNER,first:100,privacy:PUBLIC,orderBy:{field:UPDATED_AT,direction:DESC}){totalCount nodes{name url description stargazerCount primaryLanguage{name color} languages(first:20,orderBy:{field:SIZE,direction:DESC}){edges{size node{name color}}}}} contributionsCollection{totalCommitContributions contributionCalendar{totalContributions weeks{contributionDays{date contributionCount weekday}}}} pullRequests(first:1){totalCount} issues(first:1){totalCount} repositoriesContributedTo(first:100){totalCount} } }`;
 const response = await fetch('https://api.github.com/graphql', {
   method: 'POST',
   headers: { authorization: `Bearer ${token}`, 'content-type': 'application/json', 'user-agent': 'profile-card-generator' },
